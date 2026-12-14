@@ -1,77 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
 body {
-  background-image: url(https://images.unsplash.com/photo-1552152370-fb05b25ff17d?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
-  background-size: 100vw 200vh;
+  background-image: url("https://unsplash.com");
+  background-size: cover;
   background-repeat: no-repeat;
-  font-family:shrikhand ;
   background-position: center;
+  min-height: 100vh;
+  font-family: "Shrikhand", cursive;
 }
 
-.container{
-  /* padding: 10vh 6vw; */
-}
-
-.judul{
+.judul {
   display: flex;
   justify-content: center;
   text-align: center;
   align-items: center;
   position: fixed;
-  inset:0;
+  inset: 0;
   flex-direction: column;
+  padding: 0 20px;
 }
 
-.ucapan{
+.ucapan {
   background-color: white;
   font-size: 3rem;
-  padding: 3vh 3vw;
-  border: 0.3rem  solid rgb(201, 237, 243);
+  padding: 4vh 4vw;
+  border: 0.3rem solid rgb(201, 237, 243);
   border-radius: 15px;
-  box-shadow: 0px 8px 60px rgb(35, 175, 200)  ;
+  box-shadow: 0px 8px 60px rgb(35, 175, 200);
   color: rgb(72, 72, 114);
+  max-width: 90vw;
 }
 
-.oi{
+.oi {
   color: royalblue;
   font-weight: 700;
   font-size: 4rem;
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.5rem;
   display: inline-block;
 }
 
-.ko{
+.ko {
   display: flex;
   justify-content: center;
   text-align: center;
-  margin-top: 3px;
-  bottom: 20px
+  margin-top: 15px;
 }
 
-.tombol{
-  font-size: 2.1rem;
+.tombol {
+  font-size: 2rem;
   background-color: rgb(64, 64, 165);
   color: white;
-  padding: 0.2rem 0.3rem;
+  padding: 0.5rem 1.2rem;
   border-radius: 10px;
   border: 2px solid black;
   display: inline-block;
-  position: relative;
   transition: background-color 0.3s linear, color 0.3s ease;
-  margin-top: 0.3rem;
 }
 
-.tombol:hover{
+.tombol:hover {
   filter: brightness(90%);
   background-color: white;
   color: rgb(64, 64, 165);
 }
 
-.tombol:after{
-  content: '';
-  position: absolute;
-  transform: translateY(0);
-  transition: transform 0.3s ease;
+.tombol:active {
+  transform: translateY(-2px) scale(1.05);
 }
 
-.tombol:active{
-  transform: translateY(-2px) scale(1.1);
+/* Tampilan Khusus HP */
+@media (max-width: 767px) {
+  .ucapan {
+    font-size: 1.7rem;
+    padding: 3vh 5vw;
+    width: 100%;
+  }
+
+  .oi {
+    font-size: 2.3rem;
+  }
+
+  .tombol {
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+  }
 }
